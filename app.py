@@ -492,17 +492,6 @@ with st.sidebar:
             st.session_state.auto_analyzed = False
             st.session_state.pending_auto_analysis = True
             st.rerun()
-    
-    # Model selection (collapsed)
-    with st.expander("⚙️ Advanced", expanded=False):
-        model_options = [
-            "llama-3.3-70b-versatile",
-            "llama-3.1-70b-versatile",
-            "llama-3.1-8b-instant",
-            "mixtral-8x7b-32768",
-            "gemma-7b-it"
-        ]
-        st.session_state.selected_model = st.selectbox("Model", model_options, index=0)
 
 selected_model = st.session_state.selected_model
 
